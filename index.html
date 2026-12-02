@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Resumen del Seguro Familiar · Dic 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #F7F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #EFEDE7;
+      --border-hairline: rgba(17, 19, 21, 0.08);
+      --border-strong: rgba(17, 19, 21, 0.18);
+      --ink-primary: #141619;
+      --ink-muted: #5A606A;
+      --ink-faint: #8A9099;
+      --emerald: #0D6E52;
+      --emerald-tint: #EBF5F1;
+      --emerald-border: rgba(13, 110, 82, 0.24);
+      --terracotta: #C44536;
+      --terracotta-tint: #FCEFED;
+      --terracotta-border: rgba(196, 69, 54, 0.24);
+      --amber: #B86B11;
+      --amber-tint: #FDF5E9;
+      --amber-border: rgba(184, 107, 17, 0.26);
+      --slate-eliminated: #B8BCC4;
+      --font-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      background: var(--bg-paper);
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-paper);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.52;
+      overflow-x: hidden;
+      overscroll-behavior-y: none;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a, button, [role="button"] {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: 0;
+      background: none;
+      color: inherit;
+    }
+
+    .num, .kpi-val, svg text.num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sticky Top Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 246, 242, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: calc(8px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-eyebrow {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      line-height: 1.25;
+      min-width: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      min-height: 44px;
+      padding: 0 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      box-shadow: 0 1px 3px rgba(17, 19, 21, 0.08);
+    }
+
+    /* Main Container */
+    .page-main {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 16px max(16px, env(safe-area-inset-right)) calc(36px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Card Surface */
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      padding: 20px 18px 18px;
+    }
+
+    .verdict-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--emerald-tint);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      margin: 0 0 10px;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 28px;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    .hero-sub {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.52;
+      color: var(--ink-muted);
+    }
+
+    .driver-strip {
+      margin-top: 14px;
+      padding: 11px 13px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-left: 3px solid var(--emerald);
+      border-radius: 10px;
+      font-size: 14.5px;
+      line-height: 1.46;
+      color: var(--ink-primary);
+    }
+
+    /* 2x2 KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .kpi-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .kpi-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink-muted);
+    }
+
+    .kpi-val {
+      font-size: clamp(21px, 5.8vw, 25px);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--ink-primary);
+      word-break: keep-all;
+    }
+
+    .kpi-val.is-emerald {
+      color: var(--emerald);
+    }
+
+    .kpi-sub {
+      font-size: 12.5px;
+      line-height: 1.35;
+      color: var(--ink-muted);
+    }
+
+    /* Section Headers */
+    .section-title {
+      margin: 0 0 6px;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 21px;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+    }
+
+    .section-sub {
+      margin: 0 0 14px;
+      font-size: 15px;
+      line-height: 1.48;
+      color: var(--ink-muted);
+    }
+
+    /* Segmented Controls inside Sections */
+    .seg-control {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 4px;
+      margin-bottom: 14px;
+    }
+
+    .seg-btn {
+      min-height: 44px;
+      padding: 6px 10px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-align: center;
+      line-height: 1.2;
+      transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      box-shadow: 0 1px 3px rgba(17, 19, 21, 0.08);
+    }
+
+    /* SVG Containers */
+    .svg-wrap {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .chart-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .chart-bar-anim {
+      transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tap-group {
+      cursor: pointer;
+    }
+
+    .tap-group:focus-visible rect.focus-ring,
+    .tap-group:focus rect.focus-ring {
+      stroke: var(--ink-primary);
+      stroke-width: 1.5;
+    }
+
+    /* Tap-to-Inspect Callout Box */
+    .callout-box {
+      margin-top: 12px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-radius: 11px;
+      padding: 13px 14px;
+    }
+
+    .callout-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 10px;
+      margin-bottom: 6px;
+    }
+
+    .callout-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.3;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      border: 1px solid transparent;
+    }
+
+    .status-chip.emerald {
+      background: var(--emerald-tint);
+      color: var(--emerald);
+      border-color: var(--emerald-border);
+    }
+
+    .status-chip.terracotta {
+      background: var(--terracotta-tint);
+      color: var(--terracotta);
+      border-color: var(--terracotta-border);
+    }
+
+    .status-chip.amber {
+      background: var(--amber-tint);
+      color: var(--amber);
+      border-color: var(--amber-border);
+    }
+
+    .status-chip.slate {
+      background: var(--bg-subtle);
+      color: var(--ink-muted);
+      border-color: var(--border-hairline);
+    }
+
+    .status-chip.ink {
+      background: var(--ink-primary);
+      color: var(--bg-surface);
+      border-color: var(--ink-primary);
+    }
+
+    .callout-body {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    /* Spec Pills Row (Chart 2) */
+    .spec-pills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .spec-pill {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 9px;
+      padding: 9px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    /* Timeline List */
+    .timeline-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin-top: 2px;
+    }
+
+    .step-num.is-emerald {
+      background: var(--emerald-tint);
+      border-color: var(--emerald-border);
+      color: var(--emerald);
+    }
+
+    .step-num.is-amber {
+      background: var(--amber-tint);
+      border-color: var(--amber-border);
+      color: var(--amber);
+    }
+
+    .step-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .step-date {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink-primary);
+    }
+
+    .step-title {
+      margin: 0 0 4px;
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+
+    .step-desc {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.48;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 6px 4px 8px;
+      text-align: center;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--ink-faint);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div id="brand-eyebrow" class="brand-eyebrow">RESUMEN FAMILIAR · DICIEMBRE 2026</div>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" id="btn-lang-es" class="lang-btn" aria-pressed="true">Español</button>
+        <button type="button" id="btn-lang-en" class="lang-btn" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <!-- Hero -->
+    <section class="card hero-card" aria-labelledby="hero-title">
+      <div class="verdict-pill">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M4.8 8.2L7 10.4L11.4 5.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span id="hero-badge">Recomendación verificada · Progressive</span>
+      </div>
+      <h1 id="hero-title" class="hero-title">Mejor protección, $105 menos al mes.</h1>
+      <p id="hero-sub" class="hero-sub">Plan para cambiar el seguro de las dos camionetas (2025 Honda CR-V + 2026 Hyundai Tucson Hybrid) y el seguro de renta antes del cobro de diciembre.</p>
+      <div id="driver-strip" class="driver-strip"></div>
+    </section>
+
+    <!-- 2x2 KPI Grid -->
+    <section class="kpi-grid" aria-label="Indicadores clave">
+      <article class="kpi-card">
+        <div id="kpi-1-label" class="kpi-label">Ahorro estimado</div>
+        <div id="kpi-1-val" class="kpi-val is-emerald num">~$105/mes</div>
+        <div id="kpi-1-sub" class="kpi-sub num">~$1,266 al año</div>
+      </article>
+      <article class="kpi-card">
+        <div id="kpi-2-label" class="kpi-label">Protección de responsabilidad</div>
+        <div id="kpi-2-val" class="kpi-val is-emerald num">4× más</div>
+        <div id="kpi-2-sub" class="kpi-sub num">25/50/25 → 100/300/100</div>
+      </article>
+      <article class="kpi-card">
+        <div id="kpi-3-label" class="kpi-label">Deducibles y vidrio</div>
+        <div id="kpi-3-val" class="kpi-val num">$500 / $500</div>
+        <div id="kpi-3-sub" class="kpi-sub num">Comp/Coll · $0 vidrio en SC</div>
+      </article>
+      <article class="kpi-card">
+        <div id="kpi-4-label" class="kpi-label">Seguro de hogar (Renters)</div>
+        <div id="kpi-4-val" class="kpi-val">Incluido</div>
+        <div id="kpi-4-sub" class="kpi-sub">Paquete combinado auto + renta</div>
+      </article>
+    </section>
+
+    <!-- Section 1: Chart 1 Carrier Comparison -->
+    <section class="card" aria-labelledby="c1-title">
+      <h2 id="c1-title" class="section-title">Comparativa mensual por aseguradora</h2>
+      <p id="c1-sub" class="section-sub">Auto (ambas camionetas) + Renters. Toca cualquier aseguradora para ver el detalle.</p>
+
+      <div class="seg-control" role="group" aria-label="Modo de comparación">
+        <button type="button" id="c1-mode-avg" class="seg-btn" aria-pressed="true">Promedio mensual</button>
+        <button type="button" id="c1-mode-active" class="seg-btn" aria-pressed="false">Cobro real</button>
+      </div>
+
+      <div class="svg-wrap">
+        <svg id="chart1-svg" class="chart-svg" viewBox="0 0 330 295" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <div class="callout-box" id="c1-callout" aria-live="polite">
+        <div class="callout-head">
+          <span id="c1-callout-name" class="callout-title">Progressive</span>
+          <span id="c1-callout-badge" class="status-chip emerald">Recomendado · Verificado</span>
+        </div>
+        <p id="c1-callout-body" class="callout-body"></p>
+      </div>
+    </section>
+
+    <!-- Section 2: Chart 2 Coverage Upgrade -->
+    <section class="card" aria-labelledby="c2-title">
+      <h2 id="c2-title" class="section-title">Mejora real de protección (4×)</h2>
+      <p id="c2-sub" class="section-sub">Si ocurre un choque fuerte, $25,000 no alcanzan para cubrir el valor de una camioneta nueva (~$50,000).</p>
+
+      <div class="svg-wrap">
+        <svg id="chart2-svg" class="chart-svg" viewBox="0 0 330 172" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <div class="seg-control" style="margin-top: 10px;" role="group" aria-label="Detalle de cobertura">
+        <button type="button" id="c2-tab-current" class="seg-btn" aria-pressed="false">Actual 25/50/25</button>
+        <button type="button" id="c2-tab-prog" class="seg-btn" aria-pressed="true">Progressive 100/300/100</button>
+      </div>
+
+      <div class="callout-box" id="c2-callout" aria-live="polite" style="margin-top: 0;">
+        <div class="callout-head">
+          <span id="c2-callout-title" class="callout-title">Progressive 100/300/100</span>
+          <span id="c2-callout-badge" class="status-chip emerald">4× cobertura</span>
+        </div>
+        <p id="c2-callout-body" class="callout-body"></p>
+      </div>
+
+      <div class="spec-pills">
+        <div id="c2-pill-1" class="spec-pill num">$500/$500 Comp/Coll</div>
+        <div id="c2-pill-2" class="spec-pill num">$0 vidrio SC + Renters</div>
+      </div>
+    </section>
+
+    <!-- Section 3: Chart 3 Cash Flow & Horizon -->
+    <section class="card" aria-labelledby="c3-title">
+      <h2 id="c3-title" class="section-title">Flujo de efectivo: de noviembre a 2029</h2>
+      <p id="c3-sub" class="section-sub">Toca cada etapa para ver cuánto sale cada mes y cuándo llega el reembolso.</p>
+
+      <div class="svg-wrap">
+        <svg id="chart3-svg" class="chart-svg" viewBox="0 0 330 220" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <div class="callout-box" id="c3-callout" aria-live="polite">
+        <div class="callout-head">
+          <span id="c3-callout-title" class="callout-title">Diciembre (Mes de cambio)</span>
+          <span id="c3-callout-badge" class="status-chip emerald num">$153 · ~$303 reembolso est.</span>
+        </div>
+        <p id="c3-callout-body" class="callout-body"></p>
+      </div>
+    </section>
+
+    <!-- Section 4: 4-Step Action Timeline -->
+    <section class="card" aria-labelledby="s4-title">
+      <h2 id="s4-title" class="section-title" style="margin-bottom: 14px;">Plan de acción en 4 pasos</h2>
+      <ol id="timeline-list" class="timeline-list"></ol>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+      Resumen privado de uso familiar · Cifras verificadas al 1 de diciembre de 2026.
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var COPY = {
+        es: {
+          pageTitle: 'Resumen del Seguro Familiar · Dic 2026',
+          eyebrow: 'RESUMEN FAMILIAR · DICIEMBRE 2026',
+          heroBadge: 'Recomendación verificada · Progressive',
+          heroTitle: 'Mejor protección, $105 menos al mes.',
+          heroSub: 'Plan para cambiar el seguro de las dos camionetas (2025 Honda CR-V + 2026 Hyundai Tucson Hybrid) y el seguro de renta antes del cobro de diciembre.',
+          driverPrefix: 'Conductor único:',
+          driverBody: ' Solo Jean maneja las dos camionetas para mantener el precio bajo y la cobertura 100% válida.',
+          kpis: [
+            { label: 'Ahorro estimado', val: '~$105/mes', sub: '~$1,266 al año' },
+            { label: 'Protección de responsabilidad', val: '4× más', sub: '25/50/25 → 100/300/100' },
+            { label: 'Deducibles y vidrio', val: '$500 / $500', sub: 'Comp/Coll · $0 vidrio en SC' },
+            { label: 'Seguro de hogar (Renters)', val: 'Incluido', sub: 'Paquete combinado auto + renta' }
+          ],
+          c1Title: 'Comparativa mensual por aseguradora',
+          c1Sub: 'Auto (ambas camionetas) + Renters. Toca cualquier aseguradora para ver el detalle.',
+          c1ModeAvg: 'Promedio mensual',
+          c1ModeActive: 'Cobro real',
+          c1TargetLabel: 'Meta',
+          c1Unit: '/mes',
+          c1EstSuffix: ' est.',
+          carriers: [
+            {
+              id: 'progressive',
+              name: 'Progressive',
+              status: 'Recomendado · Verificado',
+              chipClass: 'emerald',
+              avg: 293,
+              active: 324,
+              color: '#0D6E52',
+              type: 'solid',
+              detail: 'Precio final ya verificado con historial completo: $293/mes promedio ($324/mes en los 5 meses de cobro real). Inicia el 9 de diciembre con $153 de pago inicial. Sube responsabilidad a 100/300/100, deducibles $500/$500, $0 vidrio en SC e incluye Renters.'
+            },
+            {
+              id: 'amfam',
+              name: 'AmFam + Renters',
+              status: 'Póliza actual · Costo alto',
+              chipClass: 'terracotta',
+              avg: 399,
+              active: 476,
+              color: '#C44536',
+              type: 'solid',
+              detail: 'Póliza actual más Renters aparte: $399/mes promedio, pero $476/mes en meses de cobro real ($455 cada día 28 + $21 de Renters). Solo ofrece cobertura mínima 25/50/25.'
+            },
+            {
+              id: 'statefarm',
+              name: 'State Farm',
+              status: 'Pendiente verificación',
+              chipClass: 'amber',
+              avg: 278,
+              active: 278,
+              isEst: true,
+              color: '#B86B11',
+              type: 'dashed',
+              detail: 'Estimado inicial de $278/mes (auto + Renters), pero aún falta que el agente confirme el precio real con el historial verificado. Correo enviado el 1 de dic; se revisa el 7 de dic.'
+            },
+            {
+              id: 'travelers',
+              name: 'Travelers',
+              status: 'Descartado · Solo auto',
+              chipClass: 'slate',
+              avg: 512,
+              active: 512,
+              color: '#B8BCC4',
+              type: 'solid',
+              detail: '$512/mes solo por auto (sin Renters incluido). Más caro que la póliza actual.'
+            },
+            {
+              id: 'nationwide',
+              name: 'Nationwide',
+              status: 'Descartado · Pre-MVR',
+              chipClass: 'slate',
+              avg: 518,
+              active: 518,
+              color: '#B8BCC4',
+              type: 'solid',
+              detail: '$518/mes solo por auto antes de revisar historial completo. Descartado de inmediato.'
+            }
+          ],
+          c2Title: 'Mejora real de protección (4×)',
+          c2Sub: 'Si ocurre un choque fuerte, $25,000 no alcanzan para cubrir el valor de una camioneta nueva (~$50,000).',
+          c2Bench: '~$50k SUV nueva',
+          c2Bar1Label: 'Actual 25/50/25 · $25k daños',
+          c2GapLabel: 'Riesgo descubierto (-$25k)',
+          c2Bar2Label: 'Progressive 100/300/100 · $100k daños',
+          c2TabCurrent: 'Actual 25/50/25',
+          c2TabProg: 'Progressive 100/300/100',
+          c2Details: {
+            current: {
+              title: 'Actual 25/50/25',
+              badge: 'Riesgo descubierto',
+              chipClass: 'terracotta',
+              body: 'Solo cubre hasta $25,000 en daños a otro auto y $50,000 por lesiones en un accidente. Cualquier excedente sale de tu bolsillo.'
+            },
+            prog: {
+              title: 'Progressive 100/300/100',
+              badge: '4× cobertura',
+              chipClass: 'emerald',
+              body: 'Sube a $100,000 en daños a terceros y $300,000 en lesiones por accidente, además de $500/$500 Comp/Coll en ambas camionetas, $0 deducible en vidrio en SC y Renters incluido.'
+            }
+          },
+          c2Pill1: '$500/$500 Comp/Coll',
+          c2Pill2: '$0 vidrio SC + Renters',
+          c3Title: 'Flujo de efectivo: de noviembre a 2029',
+          c3Sub: 'Toca cada etapa para ver cuánto sale cada mes y cuándo llega el reembolso.',
+          c3Milestones: [
+            {
+              id: 'nov',
+              short: 'Nov',
+              topVal: '$476',
+              kind: 'bar',
+              val: 476,
+              color: '#C44536',
+              title: 'Noviembre (Pago anterior)',
+              badge: '$476',
+              chipClass: 'terracotta',
+              body: 'Noviembre (Pago anterior): $476 combinados ($455 de AmFam el día 28 + $21 de Renters).'
+            },
+            {
+              id: 'dec',
+              short: 'Dic',
+              topVal: '$153',
+              refundTag: '+~$303',
+              subTag: 'Para $455',
+              kind: 'bar-refund',
+              val: 153,
+              color: '#0D6E52',
+              title: 'Diciembre (Mes de cambio)',
+              badge: '$153 · ~$303 reembolso est.',
+              chipClass: 'emerald',
+              body: 'Diciembre (Mes de cambio): Pagas $153 al activar Progressive el 9 dic, frenas el cobro de $455 del 28 dic y se estima ~$303 de reembolso de AmFam.'
+            },
+            {
+              id: 'janmay',
+              short: 'Ene–May',
+              topVal: '$324/m',
+              kind: 'bar',
+              val: 324,
+              color: '#0D6E52',
+              title: 'Enero a mayo',
+              badge: '$324/mes',
+              chipClass: 'emerald',
+              body: 'Enero a mayo: 5 pagos mensuales de $324/mes (auto + Renters), ahorrando ~$152/mes frente a los $476 anteriores.'
+            },
+            {
+              id: 'jun',
+              short: 'Jun',
+              topVal: '$16',
+              kind: 'bar',
+              val: 16,
+              color: '#0D6E52',
+              title: 'Junio 2027 (Mes 7)',
+              badge: '$16/mes',
+              chipClass: 'emerald',
+              body: 'Junio 2027 (Mes 7): Sin cobro mensual de auto al cerrar el ciclo semestral; solo ~$16 de Renters antes de la nueva renovación.'
+            },
+            {
+              id: 'may27',
+              short: "May '27",
+              topVal: 'Re-cotizar',
+              kind: 'marker-amber',
+              title: 'Mayo 2027 · Re-cotizar',
+              badge: 'Re-cotizar',
+              chipClass: 'amber',
+              body: 'Mayo 2027: Volver a cotizar el mercado con 1 mes de anticipación antes de la renovación de junio.'
+            },
+            {
+              id: 'y2029',
+              short: '2029',
+              topVal: '-$60–110',
+              kind: 'marker-emerald',
+              title: '2029 · Vencimiento de infracción',
+              badge: '~$60–$110/mes extra',
+              chipClass: 'emerald',
+              body: '2029 (Vencimiento de infracción): Al cumplirse 3 años y salir del historial, el seguro puede bajar otros ~$60 a $110/mes adicionales.'
+            }
+          ],
+          s4Title: 'Plan de acción en 4 pasos',
+          steps: [
+            {
+              num: '01',
+              date: '1 Dic',
+              status: 'Enviado',
+              tone: 'emerald',
+              title: 'Correos enviados a State Farm y Turner Agency',
+              desc: 'Se solicitaron cotizaciones formales con historial completo y conductor único (Jean) para confirmar si alguna supera la oferta de Progressive.'
+            },
+            {
+              num: '02',
+              date: '7 Dic',
+              status: 'Por revisar',
+              tone: 'amber',
+              title: 'Revisar respuestas antes de activar',
+              desc: 'Comparar respuestas finales de State Farm y Turner Agency. Si ninguna mejora ~$293/mes verificados con 100/300/100, se confirma Progressive.'
+            },
+            {
+              num: '03',
+              date: '9 Dic',
+              status: 'Activar',
+              tone: 'emerald',
+              title: 'Contratar Progressive ($153 pago inicial)',
+              desc: 'Activar póliza combinada de ambas camionetas + Renters (100/300/100, $500/$500 Comp/Coll, $0 vidrio SC) y confirmar cobertura activa.'
+            },
+            {
+              num: '04',
+              date: '10 Dic',
+              status: 'Cancelar',
+              tone: 'ink',
+              title: 'Llamar a AmFam y cancelar con 1 día de empalme',
+              desc: 'Cancelar AmFam efectivo 10 dic (1 día de empalme evita cualquier hueco de seguro en SC), detener el cobro de $455 del 28 dic y cerrar el Renters anterior si aplica.'
+            }
+          ],
+          footer: 'Resumen privado de uso familiar · Cifras verificadas al 1 de diciembre de 2026.'
+        },
+        en: {
+          pageTitle: 'Family Insurance Brief · Dec 2026',
+          eyebrow: 'FAMILY BRIEF · DECEMBER 2026',
+          heroBadge: 'Verified Recommendation · Progressive',
+          heroTitle: '4× stronger protection, ~$105 less per month.',
+          heroSub: 'Plan to switch insurance for both SUVs (2025 Honda CR-V + 2026 Hyundai Tucson Hybrid) and renters coverage before the late-December draft.',
+          driverPrefix: 'Single-driver setup:',
+          driverBody: ' Only Jean drives both SUVs to keep the rate low and coverage 100% valid.',
+          kpis: [
+            { label: 'Estimated savings', val: '~$105/mo', sub: '~$1,266 per year' },
+            { label: 'Liability protection', val: '4× higher', sub: '25/50/25 → 100/300/100' },
+            { label: 'Deductibles & glass', val: '$500 / $500', sub: 'Comp/Coll · $0 SC glass' },
+            { label: 'Renters coverage', val: 'Included', sub: 'Bundled auto + renters' }
+          ],
+          c1Title: 'Monthly cost by carrier',
+          c1Sub: 'Both SUVs + Renters. Tap any carrier to inspect coverage and billing details.',
+          c1ModeAvg: 'Monthly avg',
+          c1ModeActive: 'Active draft',
+          c1TargetLabel: 'Target',
+          c1Unit: '/mo',
+          c1EstSuffix: ' est.',
+          carriers: [
+            {
+              id: 'progressive',
+              name: 'Progressive',
+              status: 'Recommended · Verified',
+              chipClass: 'emerald',
+              avg: 293,
+              active: 324,
+              color: '#0D6E52',
+              type: 'solid',
+              detail: 'Verified post-check rate: $293/mo amortized ($324/mo during the 5 active draft months). Starts Dec 9 with $153 due at bind. Upgrades liability to 100/300/100, $500/$500 Comp/Coll, $0 SC glass, and includes Renters.'
+            },
+            {
+              id: 'amfam',
+              name: 'AmFam + Renters',
+              status: 'Current · High burn',
+              chipClass: 'terracotta',
+              avg: 399,
+              active: 476,
+              color: '#C44536',
+              type: 'solid',
+              detail: 'Current auto policy plus standalone Renters: $399/mo average, hitting $476/mo in active draft months ($455 on the 28th + $21 Renters) for minimum 25/50/25 limits.'
+            },
+            {
+              id: 'statefarm',
+              name: 'State Farm',
+              status: 'Pending verification',
+              chipClass: 'amber',
+              avg: 278,
+              active: 278,
+              isEst: true,
+              color: '#B86B11',
+              type: 'dashed',
+              detail: 'Initial $278/mo estimate (auto + Renters), still pending agent verification of the full driving record. Email sent Dec 1; checking reply on Dec 7.'
+            },
+            {
+              id: 'travelers',
+              name: 'Travelers',
+              status: 'Eliminated · Auto only',
+              chipClass: 'slate',
+              avg: 512,
+              active: 512,
+              color: '#B8BCC4',
+              type: 'solid',
+              detail: '$512/mo for auto only (no Renters included). Higher than current burn.'
+            },
+            {
+              id: 'nationwide',
+              name: 'Nationwide',
+              status: 'Eliminated · Pre-MVR',
+              chipClass: 'slate',
+              avg: 518,
+              active: 518,
+              color: '#B8BCC4',
+              type: 'solid',
+              detail: '$518/mo for auto only before record verification. Eliminated immediately.'
+            }
+          ],
+          c2Title: '4× protection upgrade',
+          c2Sub: 'In a serious crash, $25,000 in property damage falls well short of a modern SUV’s value (~$50,000).',
+          c2Bench: '~$50k avg. SUV',
+          c2Bar1Label: 'Current 25/50/25 · $25k PD',
+          c2GapLabel: 'Risk exposure (-$25k)',
+          c2Bar2Label: 'Progressive 100/300/100 · $100k PD',
+          c2TabCurrent: 'Current 25/50/25',
+          c2TabProg: 'Progressive 100/300/100',
+          c2Details: {
+            current: {
+              title: 'Current 25/50/25',
+              badge: 'Risk exposure',
+              chipClass: 'terracotta',
+              body: 'Covers only $25,000 in property damage and $50,000 per-accident injury. Any excess falls on you.'
+            },
+            prog: {
+              title: 'Progressive 100/300/100',
+              badge: '4× coverage',
+              chipClass: 'emerald',
+              body: 'Upgrades to $100,000 property damage and $300,000 injury per accident, with $500/$500 Comp/Coll on both SUVs, $0 SC glass, and Renters included.'
+            }
+          },
+          c2Pill1: '$500/$500 Comp/Coll',
+          c2Pill2: '$0 SC glass + Renters',
+          c3Title: 'Cash flow: November through 2029',
+          c3Sub: 'Tap any stage to inspect exact monthly outflows, refunds, and future savings.',
+          c3Milestones: [
+            {
+              id: 'nov',
+              short: 'Nov',
+              topVal: '$476',
+              kind: 'bar',
+              val: 476,
+              color: '#C44536',
+              title: 'November (Old baseline)',
+              badge: '$476',
+              chipClass: 'terracotta',
+              body: 'November (Old baseline): $476 combined ($455 AmFam draft on the 28th + $21 Renters).'
+            },
+            {
+              id: 'dec',
+              short: 'Dec',
+              topVal: '$153',
+              refundTag: '+~$303',
+              subTag: 'Stops $455',
+              kind: 'bar-refund',
+              val: 153,
+              color: '#0D6E52',
+              title: 'December (Switch month)',
+              badge: '$153 · ~$303 est. refund',
+              chipClass: 'emerald',
+              body: 'December (Switch month): $153 bind payment on Dec 9, stops the $455 Dec 28 AmFam draft, plus an estimated ~$303 AmFam refund.'
+            },
+            {
+              id: 'janmay',
+              short: 'Jan–May',
+              topVal: '$324/mo',
+              kind: 'bar',
+              val: 324,
+              color: '#0D6E52',
+              title: 'January–May',
+              badge: '$324/mo',
+              chipClass: 'emerald',
+              body: 'January–May: 5 active monthly payments of $324/mo (auto + Renters), saving ~$152/mo vs. the old $476 active hit.'
+            },
+            {
+              id: 'jun',
+              short: 'Jun',
+              topVal: '$16',
+              kind: 'bar',
+              val: 16,
+              color: '#0D6E52',
+              title: 'June 2027 (Month 7)',
+              badge: '$16/mo',
+              chipClass: 'emerald',
+              body: 'June 2027 (Month 7): No monthly auto draft at term end; only ~$16 est. Renters before the next renewal cycle.'
+            },
+            {
+              id: 'may27',
+              short: "May '27",
+              topVal: 'Re-shop',
+              kind: 'marker-amber',
+              title: 'May 2027 · Re-shop',
+              badge: 'Re-shop',
+              chipClass: 'amber',
+              body: 'May 2027: Re-shop the market one month ahead of the June renewal.'
+            },
+            {
+              id: 'y2029',
+              short: '2029',
+              topVal: '-$60–110',
+              kind: 'marker-emerald',
+              title: '2029 · Ticket drop-off',
+              badge: '~$60–$110/mo extra',
+              chipClass: 'emerald',
+              body: '2029 (Ticket drop-off): Once the 2026 citation drops off the 3-year rating window, expect another ~$60–$110/mo in savings.'
+            }
+          ],
+          s4Title: '4-step action timeline',
+          steps: [
+            {
+              num: '01',
+              date: 'Dec 1',
+              status: 'Sent',
+              tone: 'emerald',
+              title: 'Emails sent to State Farm & Turner Agency',
+              desc: 'Requested formal verified quotes for 1 driver (Jean) to see if either beats Progressive’s verified offer.'
+            },
+            {
+              num: '02',
+              date: 'Dec 7',
+              status: 'Upcoming',
+              tone: 'amber',
+              title: 'Check agency replies',
+              desc: 'Review State Farm and Turner Agency responses. If neither beats ~$293/mo verified at 100/300/100, lock in Progressive.'
+            },
+            {
+              num: '03',
+              date: 'Dec 9',
+              status: 'Bind',
+              tone: 'emerald',
+              title: 'Bind Progressive ($153 initial payment)',
+              desc: 'Activate bundled auto + Renters coverage for both SUVs (100/300/100, $500/$500 Comp/Coll, $0 SC glass) and confirm binders.'
+            },
+            {
+              num: '04',
+              date: 'Dec 10',
+              status: 'Cancel',
+              tone: 'ink',
+              title: 'Call AmFam to cancel with 1-day overlap',
+              desc: 'Cancel AmFam effective Dec 10 (1-day overlap avoids any SC lapse), stop the $455 Dec 28 draft, and close prior standalone Renters if replaced.'
+            }
+          ],
+          footer: 'Private family brief · Figures verified December 1, 2026.'
+        }
+      };
+
+      function getInitialLang() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var q = (params.get('lang') || '').toLowerCase();
+          if (q === 'es' || q === 'en') {
+            localStorage.setItem('insurance_lang', q);
+            return q;
+          }
+          var saved = (localStorage.getItem('insurance_lang') || '').toLowerCase();
+          if (saved === 'es' || saved === 'en') return saved;
+        } catch (e) {}
+        return 'es';
+      }
+
+      var state = {
+        lang: getInitialLang(),
+        c1Mode: 'avg',
+        c1SelectedId: 'progressive',
+        c2Tab: 'prog',
+        c3SelectedId: 'dec'
+      };
+
+      var SVG_NS = 'http://www.w3.org/2000/svg';
+
+      function el(tag, attrs, textContent) {
+        var node = document.createElementNS(SVG_NS, tag);
+        if (attrs) {
+          Object.keys(attrs).forEach(function (k) {
+            node.setAttribute(k, String(attrs[k]));
+          });
+        }
+        if (textContent !== undefined) {
+          node.textContent = textContent;
+        }
+        return node;
+      }
+
+      function renderHeaderAndHero(t) {
+        document.documentElement.lang = state.lang;
+        document.title = t.pageTitle;
+        document.getElementById('brand-eyebrow').textContent = t.eyebrow;
+
+        document.getElementById('btn-lang-es').setAttribute('aria-pressed', state.lang === 'es' ? 'true' : 'false');
+        document.getElementById('btn-lang-en').setAttribute('aria-pressed', state.lang === 'en' ? 'true' : 'false');
+
+        document.getElementById('hero-badge').textContent = t.heroBadge;
+        document.getElementById('hero-title').textContent = t.heroTitle;
+        document.getElementById('hero-sub').textContent = t.heroSub;
+
+        var driverStrip = document.getElementById('driver-strip');
+        driverStrip.textContent = '';
+        var strong = document.createElement('strong');
+        strong.textContent = t.driverPrefix;
+        driverStrip.appendChild(strong);
+        driverStrip.appendChild(document.createTextNode(t.driverBody));
+
+        for (var i = 0; i < 4; i++) {
+          var idx = i + 1;
+          document.getElementById('kpi-' + idx + '-label').textContent = t.kpis[i].label;
+          document.getElementById('kpi-' + idx + '-val').textContent = t.kpis[i].val;
+          document.getElementById('kpi-' + idx + '-sub').textContent = t.kpis[i].sub;
+        }
+      }
+
+      function renderChart1(t) {
+        document.getElementById('c1-title').textContent = t.c1Title;
+        document.getElementById('c1-sub').textContent = t.c1Sub;
+
+        var btnAvg = document.getElementById('c1-mode-avg');
+        var btnActive = document.getElementById('c1-mode-active');
+        btnAvg.textContent = t.c1ModeAvg;
+        btnActive.textContent = t.c1ModeActive;
+        btnAvg.setAttribute('aria-pressed', state.c1Mode === 'avg' ? 'true' : 'false');
+        btnActive.setAttribute('aria-pressed', state.c1Mode === 'active' ? 'true' : 'false');
+
+        var svg = document.getElementById('chart1-svg');
+        svg.textContent = '';
+
+        var defs = el('defs');
+        var pattern = el('pattern', {
+          id: 'amber-hatch',
+          width: 6,
+          height: 6,
+          patternTransform: 'rotate(45)',
+          patternUnits: 'userSpaceOnUse'
+        });
+        pattern.appendChild(el('rect', { width: 6, height: 6, fill: '#FDF5E9' }));
+        pattern.appendChild(el('line', {
+          x1: 0, y1: 0, x2: 0, y2: 6,
+          stroke: '#B86B11', 'stroke-width': 1.5, 'stroke-opacity': 0.25
+        }));
+        defs.appendChild(pattern);
+        svg.appendChild(defs);
+
+        var trackX = 12;
+        var trackMaxW = 210; // max $550 -> x=222, leaving x=226..320 completely clear for value labels
+        var maxVal = 550;
+        var rowYs = [26, 82, 138, 194, 250];
+
+        var progVal = state.c1Mode === 'avg' ? t.carriers[0].avg : t.carriers[0].active;
+        var targetX = trackX + (progVal / maxVal) * trackMaxW;
+
+        t.carriers.forEach(function (c, i) {
+          var rowY = rowYs[i];
+          var val = state.c1Mode === 'avg' ? c.avg : c.active;
+          var barW = Math.round((val / maxVal) * trackMaxW);
+          var isSelected = c.id === state.c1SelectedId;
+
+          var g = el('g', {
+            'class': 'tap-group',
+            role: 'button',
+            tabindex: '0',
+            'aria-pressed': isSelected ? 'true' : 'false',
+            'aria-label': c.name + ' $' + val + t.c1Unit + (c.isEst ? t.c1EstSuffix : '')
+          });
+
+          // Active card outline
+          g.appendChild(el('rect', {
+            'class': 'focus-ring',
+            x: 4,
+            y: rowY - 15,
+            width: 322,
+            height: 48,
+            rx: 8,
+            fill: isSelected ? '#F7F6F2' : 'transparent',
+            stroke: isSelected ? 'rgba(13, 110, 82, 0.35)' : 'transparent',
+            'stroke-width': isSelected ? 1.2 : 0
+          }));
+
+          // Carrier name (top left)
+          g.appendChild(el('text', {
+            x: trackX,
+            y: rowY - 1,
+            'font-size': 12.5,
+            'font-weight': 700,
+            fill: '#141619'
+          }, c.name));
+
+          // Status label (top right)
+          var statusFill = '#5A606A';
+          if (c.chipClass === 'emerald') statusFill = '#0D6E52';
+          else if (c.chipClass === 'terracotta') statusFill = '#C44536';
+          else if (c.chipClass === 'amber') statusFill = '#B86B11';
+
+          g.appendChild(el('text', {
+            x: 320,
+            y: rowY - 1,
+            'text-anchor': 'end',
+            'font-size': 11,
+            'font-weight': 600,
+            fill: statusFill
+          }, c.status));
+
+          // Track background
+          g.appendChild(el('rect', {
+            x: trackX,
+            y: rowY + 6,
+            width: trackMaxW,
+            height: 20,
+            rx: 5,
+            fill: '#EFEDE7',
+            opacity: 0.85
+          }));
+
+          // Data bar
+          var barAttrs = {
+            'class': 'chart-bar-anim',
+            x: trackX,
+            y: rowY + 6,
+            width: barW,
+            height: 20,
+            rx: 5
+          };
+          if (c.type === 'dashed') {
+            barAttrs.fill = 'url(#amber-hatch)';
+            barAttrs.stroke = c.color;
+            barAttrs['stroke-width'] = 1.5;
+            barAttrs['stroke-dasharray'] = '4 3';
+          } else {
+            barAttrs.fill = c.color;
+          }
+          g.appendChild(el('rect', barAttrs));
+
+          // Right-aligned tabular value
+          var valStr = '$' + val + t.c1Unit + (c.isEst ? t.c1EstSuffix : '');
+          g.appendChild(el('text', {
+            'class': 'num',
+            x: 320,
+            y: rowY + 20.5,
+            'text-anchor': 'end',
+            'font-size': 12.5,
+            'font-weight': 700,
+            fill: c.chipClass === 'slate' ? '#5A606A' : (c.chipClass === 'emerald' ? '#0D6E52' : '#141619')
+          }, valStr));
+
+          // >= 44px touch target
+          g.appendChild(el('rect', {
+            x: 0,
+            y: rowY - 16,
+            width: 330,
+            height: 50,
+            fill: 'transparent'
+          }));
+
+          function selectCarrier() {
+            state.c1SelectedId = c.id;
+            renderChart1(COPY[state.lang]);
+          }
+          g.addEventListener('click', selectCarrier);
+          g.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Enter' || ev.key === ' ') {
+              ev.preventDefault();
+              selectCarrier();
+            }
+          });
+
+          svg.appendChild(g);
+        });
+
+        // Vertical target dashed reference line across bars
+        svg.appendChild(el('line', {
+          x1: targetX,
+          y1: 22,
+          x2: targetX,
+          y2: 282,
+          stroke: '#0D6E52',
+          'stroke-width': 1.25,
+          'stroke-dasharray': '3 3',
+          opacity: 0.5
+        }));
+
+        // Update callout
+        var selected = t.carriers.filter(function (c) { return c.id === state.c1SelectedId; })[0] || t.carriers[0];
+        var selectedVal = state.c1Mode === 'avg' ? selected.avg : selected.active;
+        document.getElementById('c1-callout-name').textContent =
+          selected.name + ' · $' + selectedVal + t.c1Unit + (selected.isEst ? t.c1EstSuffix : '');
+        var badge = document.getElementById('c1-callout-badge');
+        badge.textContent = selected.status;
+        badge.className = 'status-chip ' + selected.chipClass;
+        document.getElementById('c1-callout-body').textContent = selected.detail;
+      }
+
+      function renderChart2(t) {
+        document.getElementById('c2-title').textContent = t.c2Title;
+        document.getElementById('c2-sub').textContent = t.c2Sub;
+
+        var btnCurr = document.getElementById('c2-tab-current');
+        var btnProg = document.getElementById('c2-tab-prog');
+        btnCurr.textContent = t.c2TabCurrent;
+        btnProg.textContent = t.c2TabProg;
+        btnCurr.setAttribute('aria-pressed', state.c2Tab === 'current' ? 'true' : 'false');
+        btnProg.setAttribute('aria-pressed', state.c2Tab === 'prog' ? 'true' : 'false');
+
+        document.getElementById('c2-pill-1').textContent = t.c2Pill1;
+        document.getElementById('c2-pill-2').textContent = t.c2Pill2;
+
+        var svg = document.getElementById('chart2-svg');
+        svg.textContent = '';
+
+        var defs = el('defs');
+        var gapPat = el('pattern', {
+          id: 'gap-hatch',
+          width: 6,
+          height: 6,
+          patternTransform: 'rotate(45)',
+          patternUnits: 'userSpaceOnUse'
+        });
+        gapPat.appendChild(el('rect', { width: 6, height: 6, fill: '#FCEFED' }));
+        gapPat.appendChild(el('line', {
+          x1: 0, y1: 0, x2: 0, y2: 6,
+          stroke: '#C44536', 'stroke-width': 1.2, 'stroke-opacity': 0.28
+        }));
+        defs.appendChild(gapPat);
+        svg.appendChild(defs);
+
+        // Benchmark vertical dashed segments at $50k (x=156), skipping bar title lines
+        svg.appendChild(el('text', {
+          x: 156,
+          y: 14,
+          'text-anchor': 'middle',
+          'font-size': 11,
+          'font-weight': 600,
+          fill: '#5A606A'
+        }, t.c2Bench));
+
+        svg.appendChild(el('line', {
+          x1: 156, y1: 18, x2: 156, y2: 24,
+          stroke: '#5A606A', 'stroke-width': 1.2, 'stroke-dasharray': '2 2'
+        }));
+        svg.appendChild(el('line', {
+          x1: 156, y1: 42, x2: 156, y2: 72,
+          stroke: '#5A606A', 'stroke-width': 1.2, 'stroke-dasharray': '3 3'
+        }));
+        svg.appendChild(el('line', {
+          x1: 156, y1: 105, x2: 156, y2: 146,
+          stroke: '#5A606A', 'stroke-width': 1.2, 'stroke-dasharray': '3 3'
+        }));
+
+        // Group 1: Current 25/50/25
+        var g1 = el('g', {
+          'class': 'tap-group',
+          role: 'button',
+          tabindex: '0',
+          'aria-pressed': state.c2Tab === 'current' ? 'true' : 'false',
+          'aria-label': t.c2Bar1Label
+        });
+        g1.appendChild(el('rect', {
+          'class': 'focus-ring',
+          x: 8,
+          y: 23,
+          width: 314,
+          height: 54,
+          rx: 8,
+          fill: state.c2Tab === 'current' ? '#F7F6F2' : 'transparent',
+          stroke: state.c2Tab === 'current' ? 'rgba(196, 69, 54, 0.35)' : 'transparent',
+          'stroke-width': 1.2
+        }));
+        g1.appendChild(el('text', {
+          x: 16,
+          y: 37,
+          'font-size': 12,
+          'font-weight': 600,
+          fill: '#141619'
+        }, t.c2Bar1Label));
+        g1.appendChild(el('rect', {
+          x: 16,
+          y: 44,
+          width: 70,
+          height: 24,
+          rx: 4,
+          fill: '#C44536'
+        }));
+        g1.appendChild(el('text', {
+          'class': 'num',
+          x: 51,
+          y: 60,
+          'text-anchor': 'middle',
+          'font-size': 11,
+          'font-weight': 700,
+          fill: '#FFFFFF'
+        }, '$25k'));
+        g1.appendChild(el('rect', {
+          x: 86,
+          y: 44,
+          width: 70,
+          height: 24,
+          rx: 3,
+          fill: 'url(#gap-hatch)',
+          stroke: '#C44536',
+          'stroke-width': 1,
+          'stroke-dasharray': '3 2'
+        }));
+        g1.appendChild(el('text', {
+          x: 163,
+          y: 60,
+          'font-size': 11.5,
+          'font-weight': 600,
+          fill: '#C44536'
+        }, t.c2GapLabel));
+        g1.appendChild(el('rect', { x: 0, y: 21, width: 330, height: 58, fill: 'transparent' }));
+        g1.addEventListener('click', function () { state.c2Tab = 'current'; renderChart2(COPY[state.lang]); });
+        g1.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); state.c2Tab = 'current'; renderChart2(COPY[state.lang]); }
+        });
+        svg.appendChild(g1);
+
+        // Group 2: Progressive 100/300/100
+        var g2 = el('g', {
+          'class': 'tap-group',
+          role: 'button',
+          tabindex: '0',
+          'aria-pressed': state.c2Tab === 'prog' ? 'true' : 'false',
+          'aria-label': t.c2Bar2Label
+        });
+        g2.appendChild(el('rect', {
+          'class': 'focus-ring',
+          x: 8,
+          y: 86,
+          width: 314,
+          height: 54,
+          rx: 8,
+          fill: state.c2Tab === 'prog' ? '#F7F6F2' : 'transparent',
+          stroke: state.c2Tab === 'prog' ? 'rgba(13, 110, 82, 0.35)' : 'transparent',
+          'stroke-width': 1.2
+        }));
+        g2.appendChild(el('text', {
+          x: 16,
+          y: 100,
+          'font-size': 12,
+          'font-weight': 700,
+          fill: '#0D6E52'
+        }, t.c2Bar2Label));
+        g2.appendChild(el('rect', {
+          x: 16,
+          y: 108,
+          width: 280,
+          height: 24,
+          rx: 5,
+          fill: '#0D6E52'
+        }));
+        g2.appendChild(el('line', {
+          x1: 156, y1: 108, x2: 156, y2: 132,
+          stroke: 'rgba(255,255,255,0.45)', 'stroke-width': 1.2, 'stroke-dasharray': '3 3'
+        }));
+        g2.appendChild(el('text', {
+          'class': 'num',
+          x: 288,
+          y: 124,
+          'text-anchor': 'end',
+          'font-size': 11.5,
+          'font-weight': 700,
+          fill: '#FFFFFF'
+        }, '$100,000 (4×)'));
+        g2.appendChild(el('rect', { x: 0, y: 84, width: 330, height: 58, fill: 'transparent' }));
+        g2.addEventListener('click', function () { state.c2Tab = 'prog'; renderChart2(COPY[state.lang]); });
+        g2.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); state.c2Tab = 'prog'; renderChart2(COPY[state.lang]); }
+        });
+        svg.appendChild(g2);
+
+        // Axis ticks
+        svg.appendChild(el('line', { x1: 16, y1: 146, x2: 296, y2: 146, stroke: 'rgba(17,19,21,0.14)', 'stroke-width': 1 }));
+        svg.appendChild(el('text', { 'class': 'num', x: 16, y: 161, 'font-size': 11, fill: '#8A9099' }, '$0'));
+        svg.appendChild(el('text', { 'class': 'num', x: 156, y: 161, 'text-anchor': 'middle', 'font-size': 11, fill: '#5A606A', 'font-weight': 600 }, '$50k'));
+        svg.appendChild(el('text', { 'class': 'num', x: 296, y: 161, 'text-anchor': 'end', 'font-size': 11, fill: '#0D6E52', 'font-weight': 600 }, '$100k'));
+
+        // Callout update
+        var info = t.c2Details[state.c2Tab];
+        document.getElementById('c2-callout-title').textContent = info.title;
+        var badge = document.getElementById('c2-callout-badge');
+        badge.textContent = info.badge;
+        badge.className = 'status-chip ' + info.chipClass;
+        document.getElementById('c2-callout-body').textContent = info.body;
+      }
+
+      function renderChart3(t) {
+        document.getElementById('c3-title').textContent = t.c3Title;
+        document.getElementById('c3-sub').textContent = t.c3Sub;
+
+        var svg = document.getElementById('chart3-svg');
+        svg.textContent = '';
+
+        var colW = 53;
+        var startX = 6;
+        var baseY = 172;
+        var maxH = 124;
+        var maxVal = 500;
+
+        // Baseline
+        svg.appendChild(el('line', {
+          x1: 6,
+          y1: baseY,
+          x2: 324,
+          y2: baseY,
+          stroke: 'rgba(17,19,21,0.14)',
+          'stroke-width': 1
+        }));
+
+        t.c3Milestones.forEach(function (m, i) {
+          var colX = startX + i * colW;
+          var cx = colX + colW / 2;
+          var isSelected = m.id === state.c3SelectedId;
+
+          var g = el('g', {
+            'class': 'tap-group',
+            role: 'button',
+            tabindex: '0',
+            'aria-pressed': isSelected ? 'true' : 'false',
+            'aria-label': m.title + ' ' + m.topVal
+          });
+
+          // Column highlight pill
+          g.appendChild(el('rect', {
+            'class': 'focus-ring',
+            x: colX + 2,
+            y: 8,
+            width: colW - 4,
+            height: 196,
+            rx: 8,
+            fill: isSelected ? '#F7F6F2' : 'transparent',
+            stroke: isSelected ? 'rgba(13, 110, 82, 0.38)' : 'transparent',
+            'stroke-width': 1.2
+          }));
+
+          if (m.kind === 'bar' || m.kind === 'bar-refund') {
+            var h = Math.max(6, Math.round((m.val / maxVal) * maxH));
+            var barY = baseY - h;
+            var barW = 28;
+            var barX = cx - barW / 2;
+
+            if (m.kind === 'bar-refund') {
+              // Refund / savings context pill above Dec bar
+              g.appendChild(el('rect', {
+                x: colX + 1.5,
+                y: 20,
+                width: colW - 3,
+                height: 36,
+                rx: 6,
+                fill: '#EBF5F1',
+                stroke: '#0D6E52',
+                'stroke-width': 1,
+                'stroke-dasharray': '3 2'
+              }));
+              g.appendChild(el('text', {
+                'class': 'num',
+                x: cx,
+                y: 35,
+                'text-anchor': 'middle',
+                'font-size': 10,
+                'font-weight': 700,
+                fill: '#0D6E52'
+              }, m.refundTag));
+              g.appendChild(el('text', {
+                x: cx,
+                y: 49,
+                'text-anchor': 'middle',
+                'font-size': 8.2,
+                'font-weight': 600,
+                fill: '#0D6E52'
+              }, m.subTag));
+            }
+
+            g.appendChild(el('rect', {
+              x: barX,
+              y: barY,
+              width: barW,
+              height: h,
+              rx: 4,
+              fill: m.color
+            }));
+
+            g.appendChild(el('text', {
+              'class': 'num',
+              x: cx,
+              y: barY - 6,
+              'text-anchor': 'middle',
+              'font-size': 11,
+              'font-weight': 700,
+              fill: m.color === '#C44536' ? '#C44536' : '#141619'
+            }, m.topVal));
+          } else if (m.kind === 'marker-amber') {
+            g.appendChild(el('line', {
+              x1: cx, y1: 114, x2: cx, y2: baseY,
+              stroke: '#B86B11', 'stroke-width': 1.5, 'stroke-dasharray': '3 2'
+            }));
+            g.appendChild(el('rect', {
+              x: colX + 1.5, y: 78, width: colW - 3, height: 36, rx: 7,
+              fill: '#FDF5E9', stroke: '#B86B11', 'stroke-width': 1.2
+            }));
+            g.appendChild(el('text', {
+              x: cx, y: 99, 'text-anchor': 'middle',
+              'font-size': 8.4, 'font-weight': 700, fill: '#B86B11'
+            }, m.topVal));
+            g.appendChild(el('circle', { cx: cx, cy: baseY, r: 3.5, fill: '#B86B11' }));
+          } else {
+            g.appendChild(el('line', {
+              x1: cx, y1: 114, x2: cx, y2: baseY,
+              stroke: '#0D6E52', 'stroke-width': 1.5, 'stroke-dasharray': '3 2'
+            }));
+            g.appendChild(el('rect', {
+              x: colX + 1.5, y: 78, width: colW - 3, height: 36, rx: 7,
+              fill: '#EBF5F1', stroke: '#0D6E52', 'stroke-width': 1.2
+            }));
+            g.appendChild(el('text', {
+              'class': 'num',
+              x: cx, y: 93, 'text-anchor': 'middle',
+              'font-size': 8.6, 'font-weight': 700, fill: '#0D6E52'
+            }, m.topVal));
+            g.appendChild(el('text', {
+              x: cx, y: 106, 'text-anchor': 'middle',
+              'font-size': 8.2, 'font-weight': 600, fill: '#0D6E52'
+            }, t.c1Unit));
+            g.appendChild(el('circle', { cx: cx, cy: baseY, r: 3.5, fill: '#0D6E52' }));
+          }
+
+          // Bottom axis label
+          g.appendChild(el('text', {
+            x: cx,
+            y: 192,
+            'text-anchor': 'middle',
+            'font-size': 11,
+            'font-weight': isSelected ? 700 : 600,
+            fill: isSelected ? '#0D6E52' : '#5A606A'
+          }, m.short));
+
+          // >= 44px touch target
+          g.appendChild(el('rect', {
+            x: colX,
+            y: 8,
+            width: colW,
+            height: 196,
+            fill: 'transparent'
+          }));
+
+          function selectStage() {
+            state.c3SelectedId = m.id;
+            renderChart3(COPY[state.lang]);
+          }
+          g.addEventListener('click', selectStage);
+          g.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Enter' || ev.key === ' ') {
+              ev.preventDefault();
+              selectStage();
+            }
+          });
+
+          svg.appendChild(g);
+        });
+
+        var selected = t.c3Milestones.filter(function (m) { return m.id === state.c3SelectedId; })[0] || t.c3Milestones[1];
+        document.getElementById('c3-callout-title').textContent = selected.title;
+        var badge = document.getElementById('c3-callout-badge');
+        badge.textContent = selected.badge;
+        badge.className = 'status-chip num ' + selected.chipClass;
+        document.getElementById('c3-callout-body').textContent = selected.body;
+      }
+
+      function renderTimelineAndFooter(t) {
+        document.getElementById('s4-title').textContent = t.s4Title;
+        var list = document.getElementById('timeline-list');
+        list.textContent = '';
+
+        t.steps.forEach(function (step) {
+          var li = document.createElement('li');
+          li.className = 'timeline-item';
+
+          var numBox = document.createElement('div');
+          numBox.className = 'step-num num' + (step.tone === 'emerald' ? ' is-emerald' : (step.tone === 'amber' ? ' is-amber' : ''));
+          numBox.textContent = step.num;
+
+          var content = document.createElement('div');
+
+          var meta = document.createElement('div');
+          meta.className = 'step-meta';
+
+          var dateEl = document.createElement('span');
+          dateEl.className = 'step-date num';
+          dateEl.textContent = step.date;
+
+          var chip = document.createElement('span');
+          chip.className = 'status-chip ' + step.tone;
+          chip.textContent = step.status;
+
+          meta.appendChild(dateEl);
+          meta.appendChild(chip);
+
+          var titleEl = document.createElement('h3');
+          titleEl.className = 'step-title';
+          titleEl.textContent = step.title;
+
+          var descEl = document.createElement('p');
+          descEl.className = 'step-desc';
+          descEl.textContent = step.desc;
+
+          content.appendChild(meta);
+          content.appendChild(titleEl);
+          content.appendChild(descEl);
+
+          li.appendChild(numBox);
+          li.appendChild(content);
+          list.appendChild(li);
+        });
+
+        document.getElementById('site-footer').textContent = t.footer;
+      }
+
+      function renderAll() {
+        var t = COPY[state.lang];
+        renderHeaderAndHero(t);
+        renderChart1(t);
+        renderChart2(t);
+        renderChart3(t);
+        renderTimelineAndFooter(t);
+      }
+
+      function setLang(lang) {
+        state.lang = lang;
+        try {
+          localStorage.setItem('insurance_lang', lang);
+        } catch (e) {}
+        renderAll();
+      }
+
+      document.getElementById('btn-lang-es').addEventListener('click', function () { setLang('es'); });
+      document.getElementById('btn-lang-en').addEventListener('click', function () { setLang('en'); });
+
+      document.getElementById('c1-mode-avg').addEventListener('click', function () {
+        state.c1Mode = 'avg';
+        renderChart1(COPY[state.lang]);
+      });
+      document.getElementById('c1-mode-active').addEventListener('click', function () {
+        state.c1Mode = 'active';
+        renderChart1(COPY[state.lang]);
+      });
+
+      document.getElementById('c2-tab-current').addEventListener('click', function () {
+        state.c2Tab = 'current';
+        renderChart2(COPY[state.lang]);
+      });
+      document.getElementById('c2-tab-prog').addEventListener('click', function () {
+        state.c2Tab = 'prog';
+        renderChart2(COPY[state.lang]);
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
